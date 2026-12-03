@@ -12,9 +12,9 @@ local function dump(obj)
         dumped[obj.Name] = true
 
         numb += 1
-        local ok, src = pcall(decompile, obj) --invalid argument #1 to 'writefile' (path is invalid, outside the workspace, or uses a blocked extension)
+        local ok, src = pcall(decompile, obj) 
         if ok and type(src) == "string" then
-            pcall(writefile, "MAKERSCRIPT/".. obj:GetFullName() .. "_" .. numb ..".lua", src)
+            pcall(writefile, "MAKERSCRIPT/".. obj:GetFullName() .. "_" .. numb ..".lua", src) --invalid argument #1 to 'writefile' (path is invalid, outside the workspace, or uses a blocked extension) name module by adonis
             print("done", obj:GetFullName())
         else
             warn("skip", obj:GetFullName())
