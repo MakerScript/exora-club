@@ -1,4 +1,4 @@
-local getinfo = getinfo or debug.getinfo or 
+local getinfo = getinfo or debug.getinfo or get_info
 local debugMode = true
 local hooked = {}
 
