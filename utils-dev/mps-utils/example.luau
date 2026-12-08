@@ -1,15 +1,13 @@
-local Utils = loadstring(game:HttpGet("https://raw.githubusercontent.com/USER/REPO/main/mps-utils/init.luau"))()
+--!nocheck
+local Utils = loadstring(game:HttpGet("https://raw.githubusercontent.com/MakerScript/exora-club/dev/utils-dev/mps-utils/mps-utils.bundle.luau"))()
 
 Utils.start({ verbose = true })
+print(Utils.detect.summary())
 
-local weapon = Utils.heldInfo()
-
-print(Utils.detect.report())
-
-Utils.detect.onFound = function(channel)
-	print("channel:", channel.path, channel.method, channel.key, channel.vectorArg)
+local ch = Utils.find({ listen = 3 })
+if ch then
+	print("channel:", ch.path, ch.method, ch.key, ch.vectorArg)
+	Utils.detect.fire(Vector3.new(0, 0, 0))
 end
 
-Utils.hold = function(position)
-	return Utils.detect.send(position)
-end
+Utils.stop()
