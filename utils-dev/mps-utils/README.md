@@ -1,8 +1,8 @@
 # mps-utils
 
-поиск канала MousePos в hood-играх. без интерфейса, только модуль.
+search for remote mousePos in copies of da hood's. no gui, just a module
 
-## использовать
+## Use
 
 ```lua
 local Utils = loadstring(game:HttpGet("https://raw.githubusercontent.com/MakerScript/exora-club/dev/utils-dev/mps-utils/mps-utils.bundle.luau"))()
@@ -11,7 +11,7 @@ print(Utils.detect.summary())
 Utils.stop()
 ```
 
-## пример
+## Example
 
 ```lua
 local ch = Utils.find({ listen = 3 })
@@ -21,7 +21,7 @@ if ch then
 end
 ```
 
-## не мешает другим скриптам
+## does not interfere with other scripts
 
-`require` ничего не хукает. хуки появляются только после `start()`,
-снимаются через `stop({ hard = true })`.
+`require` does not hook anything. hooks appear only after `start()`,
+they are removed after `stop({hard = true })'
