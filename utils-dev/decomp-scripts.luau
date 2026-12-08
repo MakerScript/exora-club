@@ -23,6 +23,6 @@ local function dump(obj)
 end
 
 for _, obj in ipairs(game:GetDescendants()) do dump(obj) end
--- for _, obj in ipairs(getnilinstances()) do dump(obj) end
+for _, obj in ipairs(getnilinstances()) do dump(obj) end
 
 print(numb)
